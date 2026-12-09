@@ -6,7 +6,7 @@ require (
 	charm.land/lipgloss/v2 v2.1.0
 	charm.land/log/v2 v2.0.1
 	github.com/caarlos0/go-version v0.2.2
-	github.com/charmbracelet/fang v1.0.0
+	github.com/charmbracelet/fang v1.0.1
 	github.com/spf13/cobra v1.10.2
 	sigs.k8s.io/yaml v1.6.0
 )
